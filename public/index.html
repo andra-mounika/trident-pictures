@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="MONSOON PROTOCOL — AI Production Manager. Live set oversight for an espionage thriller shooting in Bengaluru: schedule, budget, risks, safety gates and an AI agent that knows every number on the floor.">
+<title>MONSOON PROTOCOL · AI Production Manager</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎬</text></svg>">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<!-- ══════════ TOP BAR ══════════ -->
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 48 48" fill="none"><rect x="3" y="10" width="42" height="30" rx="5" stroke="currentColor" stroke-width="3.2"/><path d="M3 20h42" stroke="currentColor" stroke-width="3.2"/><path d="M16 10l6 10M28 10l6 10" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg>
+    </div>
+    <div class="brand-text">
+      <span class="brand-kicker">TRIDENT PICTURES</span>
+      <span class="brand-title">Production Manager <em>// AI</em></span>
+    </div>
+  </div>
+
+  <div class="topbar-right">
+    <div class="live-chip"><span class="live-dot"></span>ON SET · NIGHT UNIT</div>
+    <div class="date-chip" id="todayDate">—</div>
+    <div class="agent-mode" id="agentModeBadge" title="How the agent thinks">RULES</div>
+  </div>
+</header>
+
+<!-- ══════════ HERO ══════════ -->
+<section class="hero">
+  <div class="hero-art" style="background-image:url('/assets/keyart.jpg')"></div>
+  <div class="hero-scrim"></div>
+  <div class="hero-inner">
+    <div class="hero-kicker">
+      <span class="slate-chip">SLATE 013</span>
+      MAIN UNIT · BENGALURU · DAY 13 OF 24 · NIGHT SHOOT
+    </div>
+    <h1 class="hero-title">MONSOON<br>PROTOCOL</h1>
+    <p class="hero-tag">Every city keeps a secret. Bengaluru keeps ours.</p>
+
+    <div class="hero-actions">
+      <button class="btn btn-amber" data-agent="Give me the full briefing for today">Today’s briefing</button>
+      <button class="btn btn-ghost" data-agent="Generate the call sheet for tomorrow">Call sheet · Day 14</button>
+      <button class="btn btn-ghost" data-agent="Any conflicts right now?">Watch-outs</button>
+    </div>
+  </div>
+
+  <div class="ticker" aria-label="Live alerts ticker">
+    <div class="ticker-label">LIVE</div>
+    <div class="ticker-track"><div class="ticker-inner" id="tickerInner">Loading alerts…</div></div>
+  </div>
+</section>
+
+<!-- ══════════ KPI STRIP ══════════ -->
+<section class="kpis" id="kpiStrip" aria-label="Key production indicators"></section>
+
+<!-- ══════════ MAIN GRID ══════════ -->
+<main class="layout">
+
+  <!-- ───────── LEFT COLUMN ───────── -->
+  <div class="col-main">
+
+    <!-- SCHEDULE -->
+    <section class="panel schedule-panel" id="schedule">
+      <div class="panel-head">
+        <div class="panel-title">
+          <span class="panel-index">01</span>
+          <h2>Shooting Schedule</h2>
+        </div>
+        <div class="panel-hint">24 shoot days · Mon–Sat · tap a day</div>
+      </div>
+
+      <div class="day-strip" id="dayStrip" role="tablist" aria-label="Shoot days"></div>
+
+      <div class="day-detail" id="dayDetail" aria-live="polite"></div>
+    </section>
+
+    <!-- BUDGET -->
+    <section class="panel budget-panel" id="budget">
+      <div class="panel-head">
+        <div class="panel-title">
+          <span class="panel-index">02</span>
+          <h2>Budget &amp; Burn</h2>
+        </div>
+        <div class="panel-tools">
+          <span class="panel-hint hint-inline">₹24.00 Cr sanctioned · incl. ₹1.2 Cr contingency</span>
+          <button class="mini-btn amber" id="budgetLogToggle">＋ Log spend</button>
+          <button class="mini-btn" id="budgetClearBtn" title="Remove all your logged entries">Clear mine</button>
+        </div>
+      </div>
+
+      <div class="budget-grid">
+        <div class="donut-wrap">
+          <svg id="budgetDonut" viewBox="0 0 200 200" role="img" aria-label="Budget spent versus allocated"></svg>
+          <div class="donut-center">
+            <div class="donut-pct" id="donutPct">—</div>
+            <div class="donut-sub">deployed</div>
+          </div>
+          <div class="budget-totals" id="budgetTotals"></div>
+        </div>
+        <div class="dept-bars" id="deptBars"></div>
+      </div>
+
+      <form class="budget-form" id="budgetForm" hidden autocomplete="off">
+        <select id="bfDept" required aria-label="Department"></select>
+        <span class="bf-amount-wrap"><span class="bf-rupee">₹</span><input id="bfAmount" type="number" step="0.1" min="-9999" max="9999" placeholder="lakh — e.g. 2.4 (−2.4 = credit)" required aria-label="Amount in lakh rupees"></span>
+        <select id="bfType" aria-label="Entry type">
+          <option value="actual">Actual spend</option>
+          <option value="adjustment">Adjustment / correction</option>
+        </select>
+        <input id="bfNote" type="text" maxlength="140" placeholder="Note — e.g. diesel for the night shift" aria-label="Note">
+        <button type="submit" class="mini-btn amber bf-submit">Save entry</button>
+      </form>
+      <div class="budget-entries" id="budgetEntries" aria-label="Your logged budget entries"></div>
+      <div class="budget-foot" id="budgetFoot"></div>
+    </section>
+
+    <!-- RISKS -->
+    <section class="panel risk-panel" id="risks">
+      <div class="panel-head">
+        <div class="panel-title">
+          <span class="panel-index">03</span>
+          <h2>Risk Register</h2>
+        </div>
+        <div class="panel-hint">ranked by likelihood × impact</div>
+      </div>
+
+      <div class="risk-list risk-list-full" id="riskList"></div>
+    </section>
+
+  </div>
+
+  <!-- ───────── RIGHT COLUMN : AGENT ───────── -->
+  <aside class="col-agent">
+    <section class="agent-panel" id="agentPanel">
+      <div class="agent-head">
+        <div class="agent-avatar" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none">
+            <circle cx="32" cy="32" r="30" stroke="currentColor" stroke-width="2.5" opacity=".35"/>
+            <path d="M18 40V24l14 9 14-9v16" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="32" cy="14.5" r="2.2" fill="currentColor"/>
+          </svg>
+        </div>
+        <div class="agent-id">
+          <div class="agent-name">The Producer <span class="agent-codename">· “Boss”</span></div>
+          <div class="agent-role">AI Production Manager · always on set</div>
+        </div>
+        <button class="icon-btn" id="newChatBtn" title="New conversation (saves the old one to History)" aria-label="New conversation">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+
+      <div class="agent-tabs" role="tablist" aria-label="Agent panel views">
+        <button class="agent-tab active" data-tab="chatView" role="tab" aria-selected="true">Chat</button>
+        <button class="agent-tab" data-tab="historyView" role="tab" aria-selected="false">History <span class="tab-badge" id="historyCount"></span></button>
+        <button class="agent-tab" data-tab="memoryView" role="tab" aria-selected="false">Memory <span class="tab-badge" id="memoryCount"></span></button>
+      </div>
+
+      <div class="agent-view" id="chatView">
+        <div class="quick-chips" id="quickChips"></div>
+
+        <div class="chat-log" id="chatLog" aria-live="polite"></div>
+
+        <form class="chat-input" id="chatForm" autocomplete="off">
+          <input id="chatField" type="text" placeholder="Ask anything — every input is saved…" aria-label="Ask the production manager" maxlength="500">
+          <button type="submit" class="send-btn" id="sendBtn" aria-label="Send">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 12l16-7-5.5 16-2.7-6.8L4 12z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          </button>
+        </form>
+        <div class="agent-foot" id="agentFoot">Persistent memory — sessions, inputs &amp; learned facts live in SQLite</div>
+      </div>
+
+      <div class="agent-view" id="historyView" hidden>
+        <div class="view-bar">
+          <span class="view-bar-text">Every input, saved. Tap a session to reopen it.</span>
+          <button class="mini-btn danger" id="clearHistoryBtn">Clear all</button>
+        </div>
+        <div class="history-list" id="historyList"></div>
+      </div>
+
+      <div class="agent-view" id="memoryView" hidden>
+        <div class="view-bar">
+          <span class="view-bar-text" id="memoryStats">Nothing saved yet.</span>
+          <button class="mini-btn danger" id="forgetAllBtn">Forget everything</button>
+        </div>
+        <div class="memory-list" id="memoryList"></div>
+        <div class="memory-hint">Teach me in chat — “my name is Riya” · “I’m the line producer” · “remember the hotel GM is Rakesh” — and it persists here forever.</div>
+      </div>
+    </section>
+  </aside>
+</main>
+
+<!-- ══════════ BOTTOM ROW : SAFETY + WEATHER ══════════ -->
+<section class="bottom-row">
+  <section class="panel safety-panel">
+    <div class="panel-head">
+      <div class="panel-title">
+        <span class="panel-index">04</span>
+        <h2>Tonight’s Safety Gates</h2>
+      </div>
+      <div class="safety-score"><span id="safetyScoreNum">7</span><span class="safety-score-sub">/ 9 green</span></div>
+    </div>
+    <div class="safety-list" id="safetyList"></div>
+    <div class="safety-foot">
+      <span>Unlocking a critical gate is logged with the line producer.</span>
+      <button class="mini-btn" id="safetyReset">Reset board</button>
+    </div>
+  </section>
+
+  <section class="panel weather-panel">
+    <div class="panel-head">
+      <div class="panel-title">
+        <span class="panel-index">05</span>
+        <h2>IMD — Shoot Window</h2>
+      </div>
+      <div class="panel-hint">monsoon tail · verify before each company move</div>
+    </div>
+    <div class="weather-strip" id="weatherStrip"></div>
+    <div class="weather-foot">Cover set pre-rigged: <strong>RV Studios Tunnel</strong> (Dec 01–02) · <strong>Palace Kitchen</strong> (Dec 10)</div>
+  </section>
+</section>
+
+<footer class="footer">
+  <div>TRIDENT PICTURES · Monsoon Protocol · Main Unit — Bengaluru · All figures live from unit production office</div>
+  <div class="footer-dim">AI Production Manager · Python base · persistent SQLite memory · hybrid rules + LLM function-calling · v2.0</div>
+</footer>
+
+<!-- ══════════ CALL SHEET MODAL ══════════ -->
+<div class="modal" id="callSheetModal" role="dialog" aria-modal="true" aria-label="Call sheet" hidden>
+  <div class="modal-scrim" data-close-modal></div>
+  <div class="modal-card">
+    <div class="modal-head">
+      <div class="modal-title" id="callSheetTitle">Call Sheet</div>
+      <div class="modal-actions">
+        <a class="mini-btn amber" id="downloadCallSheet" href="#" download>Download PDF</a>
+        <button class="mini-btn" id="printCallSheet">Print</button>
+        <button class="icon-btn" data-close-modal aria-label="Close">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+    <pre class="callsheet" id="callSheetPre"></pre>
+    <div class="callsheet-note-bar">
+      <input id="noteInput" type="text" maxlength="280" placeholder="Add a unit note to this sheet — e.g. Rain rig rehearsal 16:30" aria-label="Add note to call sheet">
+      <button class="mini-btn amber" id="addNoteBtn">Add note</button>
+    </div>
+    <div class="callsheet-note-chips" id="noteChips" aria-label="Saved notes on this sheet"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="/app.js"></script>
+</body>
+</html>

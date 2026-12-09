@@ -1,0 +1,1477 @@
+{
+  "production": {
+    "title": "MONSOON PROTOCOL",
+    "tagline": "Every city keeps a secret. Bengaluru keeps ours.",
+    "genre": "Espionage Thriller",
+    "studio": "Trident Pictures",
+    "director": "Arjun Mehta",
+    "lineProducer": "Riya Krishnamurthy",
+    "unit": "Main Unit · Bengaluru",
+    "shootStart": "2026-11-16",
+    "shootEnd": "2026-12-12",
+    "totalShootDays": 24,
+    "workingDays": "Mon–Sat",
+    "scriptPages": 118,
+    "pagesShot": 64,
+    "totalScenes": 62,
+    "scenesCompleted": 33,
+    "totalBudgetINR": 240000000,
+    "currency": "INR",
+    "keyArt": "/assets/keyart.jpg"
+  },
+  "locations": [
+    {
+      "id": "loc-mgroad",
+      "name": "MG Road arterial stretch (night closure)",
+      "type": "EXT",
+      "permitStart": "2026-11-29",
+      "permitEnd": "2026-12-02",
+      "permitCostINR": 1400000,
+      "notes": "Traffic stop 22:00–04:00 · marshals required · police NOC"
+    },
+    {
+      "id": "loc-rvstudio",
+      "name": "RV Studios, Whitefield — Tunnel Set",
+      "type": "INT",
+      "permitStart": "2026-11-23",
+      "permitEnd": "2026-12-05",
+      "permitCostINR": 2500000,
+      "notes": "Metro tunnel build · paid through Dec 05 · strike Dec 06"
+    },
+    {
+      "id": "loc-koramangala",
+      "name": "Koramangala 4th Block — Safehouse (int)",
+      "type": "INT",
+      "permitStart": "2026-11-30",
+      "permitEnd": "2026-12-05",
+      "permitCostINR": 650000,
+      "notes": "Owner-approved · generators on terrace · egress via rear stair"
+    },
+    {
+      "id": "loc-cubbon",
+      "name": "Cubbon Park Bandstand (mornings only)",
+      "type": "EXT",
+      "permitStart": "2026-12-03",
+      "permitEnd": "2026-12-05",
+      "permitCostINR": 400000,
+      "notes": "Shoot allowed 06:00–10:30 only · no vehicles on lawns"
+    },
+    {
+      "id": "loc-lalbagh",
+      "name": "Lalbagh West Gate & Rockery",
+      "type": "EXT",
+      "permitStart": "2026-12-08",
+      "permitEnd": "2026-12-10",
+      "permitCostINR": 900000,
+      "notes": "Botanical dept permit — valid ONLY Dec 08–10 · pre-10:00 crowd window"
+    },
+    {
+      "id": "loc-palace",
+      "name": "Palace Orchid Hotel — lobby, suite, corridor, rooftop",
+      "type": "INT/EXT",
+      "permitStart": "2026-12-08",
+      "permitEnd": "2026-12-12",
+      "permitCostINR": 1800000,
+      "notes": "Full floor buyout · facade + rooftop nights Dec 10–12"
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "date": "2026-11-16",
+      "weekday": "Mon",
+      "kind": "day",
+      "status": "done",
+      "title": "Safehouse intro",
+      "locationId": "loc-koramangala",
+      "call": "08:00",
+      "wrap": "19:30",
+      "estHours": 9.5,
+      "pages": 4.5,
+      "scenes": [],
+      "notes": "Unit photography + master setups"
+    },
+    {
+      "day": 2,
+      "date": "2026-11-17",
+      "weekday": "Tue",
+      "kind": "day",
+      "status": "done",
+      "title": "Dead drop briefing",
+      "locationId": "loc-koramangala",
+      "call": "08:00",
+      "wrap": "20:00",
+      "estHours": 10,
+      "pages": 5,
+      "scenes": [],
+      "notes": "Two-camera for Arjun close-ups"
+    },
+    {
+      "day": 3,
+      "date": "2026-11-18",
+      "weekday": "Wed",
+      "kind": "split",
+      "status": "done",
+      "title": "Surveillance van · tunnel plates",
+      "locationId": "loc-rvstudio",
+      "call": "07:00",
+      "wrap": "18:00",
+      "estHours": 10,
+      "pages": 4,
+      "scenes": [],
+      "notes": "Tunnel plates + process work"
+    },
+    {
+      "day": 4,
+      "date": "2026-11-19",
+      "weekday": "Thu",
+      "kind": "day",
+      "status": "done",
+      "title": "The hand-off",
+      "locationId": "loc-koramangala",
+      "call": "08:00",
+      "wrap": "20:30",
+      "estHours": 11,
+      "pages": 5.5,
+      "scenes": [],
+      "notes": "Overtime approved — two setups spilled"
+    },
+    {
+      "day": 5,
+      "date": "2026-11-20",
+      "weekday": "Fri",
+      "kind": "day",
+      "status": "done",
+      "title": "Sana introduced",
+      "locationId": "loc-koramangala",
+      "call": "08:00",
+      "wrap": "19:00",
+      "estHours": 9,
+      "pages": 4,
+      "scenes": [],
+      "notes": "Meera Iyer pack (12 am base)"
+    },
+    {
+      "day": 6,
+      "date": "2026-11-21",
+      "weekday": "Sat",
+      "kind": "night",
+      "status": "done",
+      "title": "Rooftop surveillance",
+      "locationId": "loc-koramangala",
+      "call": "14:00",
+      "wrap": "02:00",
+      "estHours": 11,
+      "pages": 5,
+      "scenes": [],
+      "notes": "Night shoot #1 — overtime 40 min"
+    },
+    {
+      "day": 7,
+      "date": "2026-11-23",
+      "weekday": "Mon",
+      "kind": "day",
+      "status": "done",
+      "title": "Tunnel chase — blocking",
+      "locationId": "loc-rvstudio",
+      "call": "08:00",
+      "wrap": "20:00",
+      "estHours": 10,
+      "pages": 5,
+      "scenes": [],
+      "notes": "Stunt pre-rigs · VFX reference passes"
+    },
+    {
+      "day": 8,
+      "date": "2026-11-24",
+      "weekday": "Tue",
+      "kind": "day",
+      "status": "done",
+      "title": "Tunnel chase — action",
+      "locationId": "loc-rvstudio",
+      "call": "08:00",
+      "wrap": "22:00",
+      "estHours": 12,
+      "pages": 6,
+      "scenes": [],
+      "notes": "Big overtime day — wrap 22:40 · meal penalty ×3"
+    },
+    {
+      "day": 9,
+      "date": "2026-11-25",
+      "weekday": "Wed",
+      "kind": "day",
+      "status": "done",
+      "title": "Colonel's dossier",
+      "locationId": "loc-koramangala",
+      "call": "08:00",
+      "wrap": "18:30",
+      "estHours": 8.5,
+      "pages": 4.5,
+      "scenes": [],
+      "notes": "Rohit Malhotra scenes · prints good"
+    },
+    {
+      "day": 10,
+      "date": "2026-11-26",
+      "weekday": "Thu",
+      "kind": "day",
+      "status": "done",
+      "title": "Vanaja interrogation",
+      "locationId": "loc-koramangala",
+      "call": "08:00",
+      "wrap": "19:00",
+      "estHours": 9,
+      "pages": 4.5,
+      "scenes": [],
+      "notes": "Nandita Rao — single hander, 14 takes"
+    },
+    {
+      "day": 11,
+      "date": "2026-11-27",
+      "weekday": "Fri",
+      "kind": "split",
+      "status": "done",
+      "title": "Tail spotted · car interiors",
+      "locationId": "loc-koramangala",
+      "call": "06:30",
+      "wrap": "20:00",
+      "estHours": 10.5,
+      "pages": 4,
+      "scenes": [
+        "S25",
+        "S26"
+      ],
+      "notes": "Dawn exterior + process interiors"
+    },
+    {
+      "day": 12,
+      "date": "2026-11-28",
+      "weekday": "Sat",
+      "kind": "day",
+      "status": "done",
+      "title": "MG Road plates · car day",
+      "locationId": "loc-mgroad",
+      "call": "07:00",
+      "wrap": "16:00",
+      "estHours": 8,
+      "pages": 4.5,
+      "scenes": [
+        "S28",
+        "S29",
+        "S30"
+      ],
+      "notes": "Ahead of schedule — night closure unit light day"
+    },
+    {
+      "day": 13,
+      "date": "2026-11-30",
+      "weekday": "Mon",
+      "kind": "night",
+      "status": "today",
+      "title": "MG ROAD — HERO FIGHT (night)",
+      "locationId": "loc-mgroad",
+      "call": "16:00",
+      "wrap": "04:00",
+      "estHours": 11,
+      "pages": 5.5,
+      "scenes": [
+        "S31",
+        "S32"
+      ],
+      "notes": "Rain rig on standby · traffic stop 22:00–04:00 · 80 background · stunt near-miss beat"
+    },
+    {
+      "day": 14,
+      "date": "2026-12-01",
+      "weekday": "Tue",
+      "kind": "day",
+      "status": "upcoming",
+      "title": "Tunnel chase — final action",
+      "locationId": "loc-rvstudio",
+      "call": "08:00",
+      "wrap": "20:30",
+      "estHours": 10.5,
+      "pages": 4,
+      "scenes": [
+        "S33"
+      ],
+      "notes": "65% rain forecast — exterior unit moved indoors to Tunnel Set cover set"
+    },
+    {
+      "day": 15,
+      "date": "2026-12-02",
+      "weekday": "Wed",
+      "kind": "night",
+      "status": "upcoming",
+      "title": "Safehouse fight",
+      "locationId": "loc-koramangala",
+      "call": "15:00",
+      "wrap": "03:00",
+      "estHours": 11,
+      "pages": 5.5,
+      "scenes": [
+        "S34",
+        "S35"
+      ],
+      "notes": "STUNT SEQUENCE — Ravishankar + 6-man team needed"
+    },
+    {
+      "day": 16,
+      "date": "2026-12-03",
+      "weekday": "Thu",
+      "kind": "split",
+      "status": "upcoming",
+      "title": "Cubbon Park morning + safehouse day",
+      "locationId": "loc-cubbon",
+      "call": "05:30",
+      "wrap": "15:00",
+      "estHours": 9,
+      "pages": 4.5,
+      "scenes": [
+        "S36",
+        "S37"
+      ],
+      "notes": "Cubbon window 06:00–10:30 · company moves to safehouse by 12:30"
+    },
+    {
+      "day": 17,
+      "date": "2026-12-04",
+      "weekday": "Fri",
+      "kind": "split",
+      "status": "upcoming",
+      "title": "Bandstand + moving van",
+      "locationId": "loc-cubbon",
+      "call": "05:30",
+      "wrap": "14:00",
+      "estHours": 8,
+      "pages": 3.5,
+      "scenes": [
+        "S38",
+        "S39"
+      ],
+      "notes": "Van process reshoot — practical, no plates"
+    },
+    {
+      "day": 18,
+      "date": "2026-12-05",
+      "weekday": "Sat",
+      "kind": "split",
+      "status": "upcoming",
+      "title": "Safehouse dusk sequence",
+      "locationId": "loc-koramangala",
+      "call": "12:00",
+      "wrap": "21:00",
+      "estHours": 8.5,
+      "pages": 3,
+      "scenes": [
+        "S40",
+        "S41"
+      ],
+      "notes": "Tunnel Set strike commences in parallel (art dept)"
+    },
+    {
+      "day": 19,
+      "date": "2026-12-07",
+      "weekday": "Mon",
+      "kind": "day",
+      "status": "upcoming",
+      "title": "Lalbagh West Gate",
+      "locationId": "loc-lalbagh",
+      "call": "07:00",
+      "wrap": "13:00",
+      "estHours": 6,
+      "pages": 5,
+      "scenes": [
+        "S42",
+        "S43"
+      ],
+      "notes": "Permit valid Dec 08–10 ONLY — date mismatch · pre-10:00 crowd window"
+    },
+    {
+      "day": 20,
+      "date": "2026-12-08",
+      "weekday": "Tue",
+      "kind": "day",
+      "status": "upcoming",
+      "title": "Hotel — barista meet",
+      "locationId": "loc-palace",
+      "call": "08:00",
+      "wrap": "19:30",
+      "estHours": 9.5,
+      "pages": 4,
+      "scenes": [
+        "S44",
+        "S45"
+      ],
+      "notes": "Palace Orchid full-floor buyout begins"
+    },
+    {
+      "day": 21,
+      "date": "2026-12-09",
+      "weekday": "Wed",
+      "kind": "day",
+      "status": "upcoming",
+      "title": "Suite day · suite night (int)",
+      "locationId": "loc-palace",
+      "call": "08:00",
+      "wrap": "22:00",
+      "estHours": 10.5,
+      "pages": 5,
+      "scenes": [
+        "S46",
+        "S47"
+      ],
+      "notes": "Rain 25% — all interior, safe"
+    },
+    {
+      "day": 22,
+      "date": "2026-12-10",
+      "weekday": "Thu",
+      "kind": "day",
+      "status": "upcoming",
+      "title": "Facade + kitchen",
+      "locationId": "loc-palace",
+      "call": "08:00",
+      "wrap": "19:00",
+      "estHours": 9,
+      "pages": 3.5,
+      "scenes": [
+        "S48",
+        "S49"
+      ],
+      "notes": "55% rain — facade favourable only pre-11:00 · kitchen as cover"
+    },
+    {
+      "day": 23,
+      "date": "2026-12-11",
+      "weekday": "Fri",
+      "kind": "day",
+      "status": "upcoming",
+      "title": "Climax — suite (day & night)",
+      "locationId": "loc-palace",
+      "call": "07:30",
+      "wrap": "23:30",
+      "estHours": 11.5,
+      "pages": 7,
+      "scenes": [
+        "S50",
+        "S51"
+      ],
+      "notes": "Heaviest day — two company moves inside floor"
+    },
+    {
+      "day": 24,
+      "date": "2026-12-12",
+      "weekday": "Sat",
+      "kind": "split",
+      "status": "upcoming",
+      "title": "ROOFTOP FINALE + WRAP",
+      "locationId": "loc-palace",
+      "call": "13:00",
+      "wrap": "04:00",
+      "estHours": 11.5,
+      "pages": 5.5,
+      "scenes": [
+        "S52",
+        "S53"
+      ],
+      "notes": "Finale dusk+night · wrap party 00:30 · strike starts Sunday"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S25",
+      "scene": "25",
+      "day": 11,
+      "date": "2026-11-27",
+      "heading": "EXT. SAFEHOUSE ROOFTOP — DUSK",
+      "locationId": "loc-koramangala",
+      "pages": 2.5,
+      "estHours": 5,
+      "cast": [
+        "Vikram Sethi"
+      ],
+      "stunt": false,
+      "night": false,
+      "status": "done",
+      "brief": "Arjun spots the tail from the rooftop"
+    },
+    {
+      "id": "S26",
+      "scene": "26",
+      "day": 11,
+      "date": "2026-11-27",
+      "heading": "INT. SAFEHOUSE — CONTINUOUS",
+      "locationId": "loc-koramangala",
+      "pages": 1.5,
+      "estHours": 3,
+      "cast": [
+        "Meera Iyer"
+      ],
+      "stunt": false,
+      "night": false,
+      "status": "done",
+      "brief": "Sana decodes the dead-drop ledger"
+    },
+    {
+      "id": "S28",
+      "scene": "28",
+      "day": 12,
+      "date": "2026-11-28",
+      "heading": "EXT. MG ROAD — DAY (PLATE)",
+      "locationId": "loc-mgroad",
+      "pages": 1,
+      "estHours": 2.5,
+      "cast": [],
+      "stunt": false,
+      "night": false,
+      "status": "done",
+      "brief": "Establishing plates + traffic bed"
+    },
+    {
+      "id": "S29",
+      "scene": "29",
+      "day": 12,
+      "date": "2026-11-28",
+      "heading": "INT. MOVING CAR — DAY",
+      "locationId": "loc-mgroad",
+      "pages": 2,
+      "estHours": 3.5,
+      "cast": [
+        "Vikram Sethi"
+      ],
+      "stunt": false,
+      "night": false,
+      "status": "done",
+      "brief": "Process car — tail car dialogue"
+    },
+    {
+      "id": "S30",
+      "scene": "30",
+      "day": 12,
+      "date": "2026-11-28",
+      "heading": "INT. MOVING CAR — NIGHT (PROCESS)",
+      "locationId": "loc-mgroad",
+      "pages": 1.5,
+      "estHours": 2,
+      "cast": [
+        "Vikram Sethi",
+        "Devang Raichura"
+      ],
+      "stunt": false,
+      "night": false,
+      "status": "done",
+      "brief": "Process night interiors"
+    },
+    {
+      "id": "S31",
+      "scene": "31",
+      "day": 13,
+      "date": "2026-11-30",
+      "heading": "EXT. MG ROAD — NIGHT (HERO FIGHT)",
+      "locationId": "loc-mgroad",
+      "pages": 3.5,
+      "estHours": 7,
+      "cast": [
+        "Vikram Sethi",
+        "Meera Iyer",
+        "Devang Raichura",
+        "Background ×80"
+      ],
+      "stunt": true,
+      "night": true,
+      "status": "today",
+      "brief": "Hero fight · car near-miss · traffic stop 22:00–04:00"
+    },
+    {
+      "id": "S32",
+      "scene": "32",
+      "day": 13,
+      "date": "2026-11-30",
+      "heading": "EXT. MG ROAD UNDERPASS — NIGHT",
+      "locationId": "loc-mgroad",
+      "pages": 2,
+      "estHours": 4,
+      "cast": [
+        "Vikram Sethi",
+        "Background ×20"
+      ],
+      "stunt": false,
+      "night": true,
+      "status": "today",
+      "brief": "Underpass escape beat"
+    },
+    {
+      "id": "S33",
+      "scene": "33",
+      "day": 14,
+      "date": "2026-12-01",
+      "heading": "INT. METRO TUNNEL SET — CONTINUOUS",
+      "locationId": "loc-rvstudio",
+      "pages": 4,
+      "estHours": 9,
+      "cast": [
+        "Vikram Sethi",
+        "Rohit Malhotra"
+      ],
+      "stunt": true,
+      "night": false,
+      "status": "scheduled",
+      "brief": "Tunnel chase final · rain visible through tunnel mouth"
+    },
+    {
+      "id": "S34",
+      "scene": "34",
+      "day": 15,
+      "date": "2026-12-02",
+      "heading": "INT. SAFEHOUSE — NIGHT",
+      "locationId": "loc-koramangala",
+      "pages": 3,
+      "estHours": 5,
+      "cast": [
+        "Meera Iyer",
+        "Devang Raichura"
+      ],
+      "stunt": false,
+      "night": true,
+      "status": "scheduled",
+      "brief": "Betrayal revealed in the kitchen"
+    },
+    {
+      "id": "S35",
+      "scene": "35",
+      "day": 15,
+      "date": "2026-12-02",
+      "heading": "INT. SAFEHOUSE KITCHEN — FIGHT",
+      "locationId": "loc-koramangala",
+      "pages": 2.5,
+      "estHours": 6,
+      "cast": [
+        "Meera Iyer",
+        "Stunt doubles ×4"
+      ],
+      "stunt": true,
+      "night": true,
+      "status": "scheduled",
+      "brief": "Kitchen fight — knives, glass, practical breakaway"
+    },
+    {
+      "id": "S36",
+      "scene": "36",
+      "day": 16,
+      "date": "2026-12-03",
+      "heading": "EXT. CUBBON PARK — MORNING",
+      "locationId": "loc-cubbon",
+      "pages": 2.5,
+      "estHours": 4,
+      "cast": [
+        "Vikram Sethi",
+        "Nandita Rao"
+      ],
+      "stunt": false,
+      "night": false,
+      "status": "scheduled",
+      "brief": "Dead drop — park bench pass-by"
+    },
+    {
+      "id": "S37",
+      "scene": "37",
+      "day": 16,
+      "date": "2026-12-03",
+      "heading": "INT. SAFEHOUSE — DAY",
+      "locationId": "loc-koramangala",
+      "pages": 2,
+      "estHours": 4,
+      "cast": [
+        "Vikram Sethi"
+      ],
+      "stunt": false,
+      "night": false,
+      "status": "scheduled",
+      "brief": "Arjun corners the mole"
+    },
+    {
+      "id": "S38",
+      "scene": "38",
+      "day": 17,
+      "date": "2026-12-04",
+      "heading": "EXT. CUBBON PARK BANDSTAND — DAY",
+      "locationId": "loc-cubbon",
+      "pages": 2,
+      "estHours": 3.5,
+      "cast": [
+        "Vikram Sethi"
+      ],
+      "stunt": false,
+      "night": false,
+      "status": "scheduled",
+      "brief": "Bandstand meet — 30-second clock"
+    },
+    {
+      "id": "S39",
+      "scene": "39",
+      "day": 17,
+      "date": "2026-12-04",
+      "heading": "INT. MOVING VAN — DAY",
+      "locationId": "loc-cubbon",
+      "pages": 1.5,
+      "estHours": 3,
+      "cast": [
+        "Rohit Malhotra"
+      ],
+      "stunt": false,
+      "night": false,
+      "status": "scheduled",
+      "brief": "Van tail — practical"
+    },
+    {
+      "id": "S40",
+      "scene": "40",
+      "day": 18,
+      "date": "2026-12-05",
+      "heading": "INT. SAFEHOUSE — DUSK",
+      "locationId": "loc-koramangala",
+      "pages": 2,
+      "estHours": 4,
+      "cast": [
+        "Meera Iyer",
+        "Vikram Sethi"
+      ],
+      "stunt": false,
+      "night": false,
+      "status": "scheduled",
+      "brief": "Reconciliation beat"
+    },
+    {
+      "id": "S41",
+      "scene": "41",
+      "day": 18,
+      "date": "2026-12-05",
+      "heading": "EXT. SAFEHOUSE LANE — DUSK",
+      "locationId": "loc-koramangala",
+      "pages": 1,
+      "estHours": 2.5,
+      "cast": [
+        "Vikram Sethi"
+      ],
+      "stunt": false,
+      "night": false,
+      "status": "scheduled",
+      "brief": "Lane silhouette"
+    },
+    {
+      "id": "S42",
+      "scene": "42",
+      "day": 19,
+      "date": "2026-12-07",
+      "heading": "EXT. LALBAGH WEST GATE — DAY",
+      "locationId": "loc-lalbagh",
+      "pages": 3,
+      "estHours": 3.5,
+      "cast": [
+        "Vikram Sethi",
+        "Nandita Rao"
+      ],
+      "stunt": false,
+      "night": false,
+      "status": "scheduled",
+      "brief": "Gate hand-off — crowded botanical grounds"
+    },
+    {
+      "id": "S43",
+      "scene": "43",
+      "day": 19,
+      "date": "2026-12-07",
+      "heading": "EXT. LALBAGH ROCKERY — DAY",
+      "locationId": "loc-lalbagh",
+      "pages": 2,
+      "estHours": 2.5,
+      "cast": [
+        "Vikram Sethi"
+      ],
+      "stunt": false,
+      "night": false,
+      "status": "scheduled",
+      "brief": "Rockery tail — compressed pages"
+    },
+    {
+      "id": "S44",
+      "scene": "44",
+      "day": 20,
+      "date": "2026-12-08",
+      "heading": "INT. PALACE HOTEL LOBBY — DAY",
+      "locationId": "loc-palace",
+      "pages": 2.5,
+      "estHours": 5,
+      "cast": [
+        "Vikram Sethi",
+        "Devang Raichura",
+        "Background ×40"
+      ],
+      "stunt": false,
+      "night": false,
+      "status": "scheduled",
+      "brief": "Barista meet — the pass"
+    },
+    {
+      "id": "S45",
+      "scene": "45",
+      "day": 20,
+      "date": "2026-12-08",
+      "heading": "INT. PALACE HOTEL CORRIDOR — NIGHT",
+      "locationId": "loc-palace",
+      "pages": 1.5,
+      "estHours": 3.5,
+      "cast": [
+        "Devang Raichura"
+      ],
+      "stunt": false,
+      "night": true,
+      "status": "scheduled",
+      "brief": "Corridor tail"
+    },
+    {
+      "id": "S46",
+      "scene": "46",
+      "day": 21,
+      "date": "2026-12-09",
+      "heading": "INT. PALACE HOTEL SUITE — DAY",
+      "locationId": "loc-palace",
+      "pages": 3,
+      "estHours": 5.5,
+      "cast": [
+        "Vikram Sethi",
+        "Meera Iyer"
+      ],
+      "stunt": false,
+      "night": false,
+      "status": "scheduled",
+      "brief": "Suite stand-off"
+    },
+    {
+      "id": "S47",
+      "scene": "47",
+      "day": 21,
+      "date": "2026-12-09",
+      "heading": "INT. PALACE HOTEL SUITE — NIGHT",
+      "locationId": "loc-palace",
+      "pages": 2,
+      "estHours": 5,
+      "cast": [
+        "Vikram Sethi",
+        "Meera Iyer"
+      ],
+      "stunt": false,
+      "night": true,
+      "status": "scheduled",
+      "brief": "After-hours ledger swap"
+    },
+    {
+      "id": "S48",
+      "scene": "48",
+      "day": 22,
+      "date": "2026-12-10",
+      "heading": "EXT. PALACE HOTEL FACADE — DAY",
+      "locationId": "loc-palace",
+      "pages": 2,
+      "estHours": 3,
+      "cast": [
+        "Vikram Sethi",
+        "Background ×60"
+      ],
+      "stunt": false,
+      "night": false,
+      "status": "scheduled",
+      "brief": "Facade exit — escrow hand-off"
+    },
+    {
+      "id": "S49",
+      "scene": "49",
+      "day": 22,
+      "date": "2026-12-10",
+      "heading": "INT. PALACE HOTEL KITCHEN — DAY",
+      "locationId": "loc-palace",
+      "pages": 1.5,
+      "estHours": 4,
+      "cast": [
+        "Devang Raichura"
+      ],
+      "stunt": false,
+      "night": false,
+      "status": "scheduled",
+      "brief": "Kitchen cover set — close call"
+    },
+    {
+      "id": "S50",
+      "scene": "50",
+      "day": 23,
+      "date": "2026-12-11",
+      "heading": "INT. PALACE HOTEL SUITE — DAY (CLIMAX)",
+      "locationId": "loc-palace",
+      "pages": 4,
+      "estHours": 6,
+      "cast": [
+        "Vikram Sethi",
+        "Rohit Malhotra",
+        "Meera Iyer"
+      ],
+      "stunt": true,
+      "night": false,
+      "status": "scheduled",
+      "brief": "Climax day — three-hander"
+    },
+    {
+      "id": "S51",
+      "scene": "51",
+      "day": 23,
+      "date": "2026-12-11",
+      "heading": "INT. PALACE HOTEL SUITE — NIGHT",
+      "locationId": "loc-palace",
+      "pages": 3,
+      "estHours": 5.5,
+      "cast": [
+        "Vikram Sethi",
+        "Rohit Malhotra"
+      ],
+      "stunt": false,
+      "night": true,
+      "status": "scheduled",
+      "brief": "Collapse of the operation"
+    },
+    {
+      "id": "S52",
+      "scene": "52",
+      "day": 24,
+      "date": "2026-12-12",
+      "heading": "EXT. PALACE HOTEL ROOFTOP — DUSK (FINALE)",
+      "locationId": "loc-palace",
+      "pages": 3.5,
+      "estHours": 5.5,
+      "cast": [
+        "Vikram Sethi",
+        "Meera Iyer",
+        "Background ×30"
+      ],
+      "stunt": false,
+      "night": false,
+      "status": "scheduled",
+      "brief": "Rooftop finale — the hand-off completes"
+    },
+    {
+      "id": "S53",
+      "scene": "53",
+      "day": 24,
+      "date": "2026-12-12",
+      "heading": "EXT. PALACE HOTEL ROOFTOP — NIGHT",
+      "locationId": "loc-palace",
+      "pages": 2,
+      "estHours": 6,
+      "cast": [
+        "Vikram Sethi",
+        "Meera Iyer"
+      ],
+      "stunt": false,
+      "night": true,
+      "status": "scheduled",
+      "brief": "Final exchange + wrap"
+    }
+  ],
+  "budget": [
+    {
+      "dept": "Cast",
+      "allocated": 52000000,
+      "spent": 29000000,
+      "projectedFinal": 53500000
+    },
+    {
+      "dept": "Crew & Labour",
+      "allocated": 36000000,
+      "spent": 24000000,
+      "projectedFinal": 37500000
+    },
+    {
+      "dept": "Locations & Permits",
+      "allocated": 21000000,
+      "spent": 19000000,
+      "projectedFinal": 23200000
+    },
+    {
+      "dept": "Art & Set",
+      "allocated": 24000000,
+      "spent": 15000000,
+      "projectedFinal": 23800000
+    },
+    {
+      "dept": "Camera, Grip & Lighting",
+      "allocated": 28000000,
+      "spent": 16000000,
+      "projectedFinal": 28500000
+    },
+    {
+      "dept": "Sound",
+      "allocated": 9000000,
+      "spent": 4000000,
+      "projectedFinal": 8800000
+    },
+    {
+      "dept": "Costume & Makeup",
+      "allocated": 8000000,
+      "spent": 5000000,
+      "projectedFinal": 8200000
+    },
+    {
+      "dept": "Transport & Logistics",
+      "allocated": 11000000,
+      "spent": 9500000,
+      "projectedFinal": 13200000
+    },
+    {
+      "dept": "Catering",
+      "allocated": 7000000,
+      "spent": 4100000,
+      "projectedFinal": 7600000
+    },
+    {
+      "dept": "VFX & Post (reserve)",
+      "allocated": 26000000,
+      "spent": 1500000,
+      "projectedFinal": 26500000
+    },
+    {
+      "dept": "Contingency",
+      "allocated": 12000000,
+      "spent": 0,
+      "projectedFinal": 12000000
+    },
+    {
+      "dept": "Insurance & Legal",
+      "allocated": 6000000,
+      "spent": 4200000,
+      "projectedFinal": 6000000
+    }
+  ],
+  "keyCrew": [
+    {
+      "name": "Arjun Mehta",
+      "role": "Director",
+      "dept": "Direction",
+      "dayRateINR": 350000
+    },
+    {
+      "name": "Riya Krishnamurthy",
+      "role": "Line Producer",
+      "dept": "Production",
+      "dayRateINR": 250000
+    },
+    {
+      "name": "Sanjay Kapoor",
+      "role": "Director of Photography",
+      "dept": "Camera",
+      "dayRateINR": 400000
+    },
+    {
+      "name": "Priya Nair",
+      "role": "First Assistant Director",
+      "dept": "Direction",
+      "dayRateINR": 120000
+    },
+    {
+      "name": "Murugan",
+      "role": "Gaffer",
+      "dept": "Lighting",
+      "dayRateINR": 60000
+    },
+    {
+      "name": "Deepak Shetty",
+      "role": "Sound Mixer",
+      "dept": "Sound",
+      "dayRateINR": 70000
+    },
+    {
+      "name": "Anita Rao",
+      "role": "Production Coordinator",
+      "dept": "Production",
+      "dayRateINR": 60000
+    },
+    {
+      "name": "Lakshmi Iyer",
+      "role": "Makeup HOD",
+      "dept": "Costume & Makeup",
+      "dayRateINR": 45000
+    },
+    {
+      "name": "Farhan Sheikh",
+      "role": "Costume HOD",
+      "dept": "Costume & Makeup",
+      "dayRateINR": 45000
+    },
+    {
+      "name": "Ravishankar",
+      "role": "Stunt Coordinator",
+      "dept": "Stunts",
+      "dayRateINR": 90000,
+      "unavailable": [
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "unavailableReason": "Committed to another production (dead-day clause)"
+    },
+    {
+      "name": "Kavya Reddy",
+      "role": "Art Director",
+      "dept": "Art",
+      "dayRateINR": 80000
+    },
+    {
+      "name": "Imran Ali",
+      "role": "VFX Supervisor",
+      "dept": "VFX",
+      "dayRateINR": 110000
+    },
+    {
+      "name": "Col. (Retd.) Suresh Menon",
+      "role": "Safety Officer",
+      "dept": "Safety",
+      "dayRateINR": 55000
+    },
+    {
+      "name": "Ramesh Naidu",
+      "role": "Transport Captain",
+      "dept": "Transport",
+      "dayRateINR": 35000
+    },
+    {
+      "name": "Meena Pillai",
+      "role": "Production Accountant",
+      "dept": "Accounts",
+      "dayRateINR": 65000
+    }
+  ],
+  "cast": [
+    {
+      "name": "Vikram Sethi",
+      "character": "Arjun Rao",
+      "dayRateINR": 1200000,
+      "daysBooked": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        8,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "firstLook": true
+    },
+    {
+      "name": "Meera Iyer",
+      "character": "Sana",
+      "dayRateINR": 700000,
+      "daysBooked": [
+        5,
+        13,
+        15,
+        18,
+        20,
+        21,
+        23,
+        24
+      ],
+      "firstLook": true
+    },
+    {
+      "name": "Rohit Malhotra",
+      "character": "Col. Bakshi",
+      "dayRateINR": 350000,
+      "daysBooked": [
+        9,
+        14,
+        17,
+        23
+      ],
+      "firstLook": false
+    },
+    {
+      "name": "Nandita Rao",
+      "character": "Vanaja",
+      "dayRateINR": 250000,
+      "daysBooked": [
+        10,
+        16,
+        19
+      ],
+      "firstLook": false
+    },
+    {
+      "name": "Devang Raichura",
+      "character": "The Broker",
+      "dayRateINR": 200000,
+      "daysBooked": [
+        12,
+        13,
+        15,
+        20,
+        22
+      ],
+      "firstLook": false
+    }
+  ],
+  "risks": [
+    {
+      "id": "R-01",
+      "title": "Lalbagh permit mismatch (shoot Dec 07 vs permit Dec 08–10)",
+      "category": "Locations",
+      "likelihood": 5,
+      "impact": 4,
+      "owner": "Locations Dept / Riya K",
+      "mitigation": "Shift Lalbagh block to Days 20–21 is impossible (hotel locked); request permit extension/validity change to Dec 07 OR swap Day 19 with Day 20 hotel scenes",
+      "status": "open",
+      "severity": "critical"
+    },
+    {
+      "id": "R-02",
+      "title": "Stunt coordinator unavailable Dec 02–04 (Day 15 kitchen fight)",
+      "category": "Stunts",
+      "likelihood": 5,
+      "impact": 4,
+      "owner": "Production / Ravishankar",
+      "mitigation": "Move Sc 35 to Day 17+ (Ravishankar back Dec 05), or bring in deputy coordinator (quote ₹1.4L + ₹60k/day) — DOP-approved",
+      "status": "open",
+      "severity": "critical"
+    },
+    {
+      "id": "R-03",
+      "title": "IMD monsoon tail — 65–70% rain Dec 01–02",
+      "category": "Weather",
+      "likelihood": 4,
+      "impact": 3,
+      "owner": "AD / Locations",
+      "mitigation": "Tunnel Set (RV Studios) held as cover set Dec 01–02 — exterior unit moved indoors · rain deflector walls ready",
+      "status": "mitigating",
+      "severity": "high"
+    },
+    {
+      "id": "R-04",
+      "title": "Transport & logistics trending +20% (₹22L over by wrap)",
+      "category": "Budget",
+      "likelihood": 4,
+      "impact": 2,
+      "owner": "Transport Captain / Accts",
+      "mitigation": "Consolidate night moves · night allowance capped · diesel card audit weekly",
+      "status": "monitoring",
+      "severity": "medium"
+    },
+    {
+      "id": "R-05",
+      "title": "Overtime burn — projected ₹18–22L excess if 11+ hr days persist",
+      "category": "Budget / Labour",
+      "likelihood": 4,
+      "impact": 3,
+      "owner": "AD / Line Producer",
+      "mitigation": "Tighten Day 23 call (07:30) · pre-light night before · split Days 13 & 15 company moves",
+      "status": "open",
+      "severity": "high"
+    },
+    {
+      "id": "R-06",
+      "title": "VFX vendor (Nebula FX) delivery slip for tunnel chase plates",
+      "category": "Post / VFX",
+      "likelihood": 3,
+      "impact": 3,
+      "owner": "VFX Sup Imran Ali",
+      "mitigation": "First review Dec 05 · hold 6 extra shoot days of clean plates pre-paid · backup vendor on standby",
+      "status": "monitoring",
+      "severity": "medium"
+    },
+    {
+      "id": "R-07",
+      "title": "DOP single point of failure — no backup camera operator",
+      "category": "Camera",
+      "likelihood": 2,
+      "impact": 5,
+      "owner": "Camera Dept",
+      "mitigation": "Standby AC-qualified operator identified (Bengaluru roster) · not yet booked",
+      "status": "open",
+      "severity": "high"
+    },
+    {
+      "id": "R-08",
+      "title": "Police NOC for MG Road traffic stop (tonight, 22:00–04:00)",
+      "category": "Safety / Legal",
+      "likelihood": 3,
+      "impact": 4,
+      "owner": "Locations / Anita Rao",
+      "mitigation": "NOC pending from jurisdiction DCP office — follow up 15:00 today · if denied, underpass coverage cancelled, only 31A insert possible",
+      "status": "open",
+      "severity": "critical"
+    },
+    {
+      "id": "R-09",
+      "title": "Palace Hotel facade rain exposure Dec 10 (55% probability)",
+      "category": "Weather / Locations",
+      "likelihood": 3,
+      "impact": 2,
+      "owner": "AD / Locations",
+      "mitigation": "Shoot facade 06:30–10:30 · kitchen (INT) as full-day cover",
+      "status": "mitigating",
+      "severity": "medium"
+    }
+  ],
+  "safetyToday": [
+    {
+      "id": "SAF-01",
+      "item": "Traffic-stop police NOC (MG Road, 22:00–04:00)",
+      "owner": "Locations / Anita Rao",
+      "done": false,
+      "critical": true
+    },
+    {
+      "id": "SAF-02",
+      "item": "Two traffic marshals + hi-vis at both ends of closure",
+      "owner": "Transport / Ramesh Naidu",
+      "done": true,
+      "critical": true
+    },
+    {
+      "id": "SAF-03",
+      "item": "Ambulance + paramedic on standby (Apollo, on site)",
+      "owner": "Safety / Col. Menon",
+      "done": true,
+      "critical": true
+    },
+    {
+      "id": "SAF-04",
+      "item": "First-aid kit + oxygen cascade at base camp",
+      "owner": "Safety / Col. Menon",
+      "done": true,
+      "critical": true
+    },
+    {
+      "id": "SAF-05",
+      "item": "Fire extinguishers ×2 staged at generator",
+      "owner": "Grip",
+      "done": true,
+      "critical": false
+    },
+    {
+      "id": "SAF-06",
+      "item": "Crew egress lighting + marked assembly point (underpass south ramp)",
+      "owner": "Gaffer / Murugan",
+      "done": true,
+      "critical": true
+    },
+    {
+      "id": "SAF-07",
+      "item": "Weather watch — rain rig decision by 18:00 (60% overnight)",
+      "owner": "AD / Priya Nair",
+      "done": false,
+      "critical": true
+    },
+    {
+      "id": "SAF-08",
+      "item": "Emergency contact card circulated to all 214 crew",
+      "owner": "Production Office",
+      "done": true,
+      "critical": false
+    },
+    {
+      "id": "SAF-09",
+      "item": "Stunt near-miss briefing — cast + doubles + marshals (17:30)",
+      "owner": "Stunts / Ravishankar",
+      "done": true,
+      "critical": true
+    }
+  ],
+  "weather": [
+    {
+      "date": "2026-11-30",
+      "day": "Today",
+      "condition": "Overcast, evening drizzle",
+      "tempC": 27,
+      "rainPct": 35
+    },
+    {
+      "date": "2026-12-01",
+      "day": "Tue",
+      "condition": "Showers, humid",
+      "tempC": 26,
+      "rainPct": 65
+    },
+    {
+      "date": "2026-12-02",
+      "day": "Wed",
+      "condition": "Steady rain likely",
+      "tempC": 25,
+      "rainPct": 70
+    },
+    {
+      "date": "2026-12-03",
+      "day": "Thu",
+      "condition": "Partly cloudy, showers PM",
+      "tempC": 28,
+      "rainPct": 20
+    },
+    {
+      "date": "2026-12-04",
+      "day": "Fri",
+      "condition": "Clear",
+      "tempC": 29,
+      "rainPct": 10
+    },
+    {
+      "date": "2026-12-05",
+      "day": "Sat",
+      "condition": "Clear to partly cloudy",
+      "tempC": 29,
+      "rainPct": 15
+    },
+    {
+      "date": "2026-12-07",
+      "day": "Mon",
+      "condition": "Partly cloudy",
+      "tempC": 28,
+      "rainPct": 25
+    },
+    {
+      "date": "2026-12-08",
+      "day": "Tue",
+      "condition": "Light showers",
+      "tempC": 26,
+      "rainPct": 55
+    },
+    {
+      "date": "2026-12-10",
+      "day": "Thu",
+      "condition": "Cloudy, showers PM",
+      "tempC": 27,
+      "rainPct": 55
+    }
+  ],
+  "kpis": {
+    "scheduleVarianceDays": -0.5,
+    "scheduleNote": "Half a day ahead — Day 12 finished early; Day 8 overtime absorbed",
+    "budgetBurnPct": 54.7,
+    "projectedOverrunCr": 0.88,
+    "openRisks": 9,
+    "criticalRisks": 3,
+    "safetyScore": 7,
+    "safetyTotal": 9,
+    "unionHoursWarn": true,
+    "avgHoursPerDay": 10,
+    "mealPenalties": 6
+  }
+}
